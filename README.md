@@ -1,4 +1,4 @@
-# Aircacao Business-Plan
+# Aircacao Business Plan
 
 **Building the world’s first open-source airline business plan.**  
 Aircacao is reimagining how aviation is built: transparently, collaboratively, and with shared ownership.
