@@ -109,4 +109,3 @@ If you have questions or need clarification:
 
 Thank you for your interest in improving the Aircacao Business-Plan. We’re excited about building this together—and rewarding meaningful contributions along the way. Let's build something great!
 
----
