@@ -12,6 +12,9 @@ Thanks for considering a contribution to the Aircacao Business-Plan. Whether you
   - [1. How You Can Contribute](#1-how-you-can-contribute)
   - [2. Getting Started](#2-getting-started)
   - [3. Contribution Workflow](#3-contribution-workflow)
+    - [Summary of Changes](#summary-of-changes)
+    - [Intent](#intent)
+    - [Checklist](#checklist)
   - [4. Review \& Response Times](#4-review--response-times)
   - [5. Recognition \& Incentive Program](#5-recognition--incentive-program)
   - [6. Code of Conduct](#6-code-of-conduct)
@@ -63,7 +66,6 @@ No contribution is too small—every input is valued.
   - [ ] Linked related issues (if applicable)
 
   Thank you for contributing!
-````
 
 ---
 
